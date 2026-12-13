@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "grok-agent"
-version = "0.1.0"
-description = "Personal AI Agent Toolkit — ship real automations fast"
+version = "0.2.0"
+description = "Python agent CLI with optional live xAI Grok generation"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
