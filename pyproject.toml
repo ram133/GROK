@@ -12,7 +12,7 @@ license = {text = "MIT"}
 authors = [
     {name = "Clifford Ray Hackett", email = "3659745@gmail.com"}
 ]
-keywords = ["ai", "agents", "automation", "llm", "personal-ai"]
+keywords = ["ai", "agents", "automation", "llm", "personal-ai", "free"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
@@ -33,3 +33,4 @@ grok = "grok.cli.main:app"
 [project.urls]
 Homepage = "https://github.com/ram133/GROK"
 Repository = "https://github.com/ram133/GROK"
+"Free AI Resources" = "https://github.com/ram133/GROK/blob/main/docs/free-ai-resources.md"

@@ -23,5 +23,9 @@ def main() -> None:
         print(result.output)
 
 
+    print("\n=== Example 4: Tools ===")
+    agent.run("list tools")
+    agent.run("tool:local_time")
+
 if __name__ == "__main__":
     main()
