@@ -8,15 +8,21 @@ Ship real automations, research, and content systems in minutes.
 [![Status](https://img.shields.io/badge/status-active-success.svg)]()
 [![Live Site](https://img.shields.io/badge/Live_Site-ram133.github.io%2FGROK-22d3ee)](https://ram133.github.io/GROK/)
 [![Free First](https://img.shields.io/badge/Prime_Directive-FREE-22d3ee)](docs/free-ai-resources.md)
+[![Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/ram133)
 
 > A living demonstration of what happens when you treat AI as a serious engineering partner instead of a chat toy.
 
 **Live site:** https://ram133.github.io/GROK/  
 **Repo:** https://github.com/ram133/GROK  
 **Free AI resources:** [docs/free-ai-resources.md](docs/free-ai-resources.md)  
-**Agent guidance:** [AGENTS.md](AGENTS.md)
+**Agent guidance:** [AGENTS.md](AGENTS.md)  
+**Growth system:** [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
 
 **Prime directive: FREE.** Core value requires zero credit cards and zero paid subscriptions. Optional free-tier LLMs can be plugged in later and always fall back to the local engine.
+
+**Star this repo** if you want more free, high-leverage AI agent tooling.  
+**Watch** it for updates.  
+Join the free monetization engine: [Affiliates27bot](https://t.me/Affiliates27bot)
 
 ---
 
@@ -98,13 +104,29 @@ See [docs/free-ai-resources.md](docs/free-ai-resources.md) for the latest curate
 
 ---
 
-## Commercial Path
+## Commercial Path (Free Core → Paid Help)
 
 **Now (Open Source)**  
 Free, useful, well-documented core. No credit card required for core value.
 
 **Want it customized or extended live?**  
 → [services](https://github.com/ram133/services) — $1 per minute
+
+**Support the free work**  
+→ [GitHub Sponsors](https://github.com/sponsors/ram133)
+
+**Earn with free tools**  
+→ [Affiliates27bot](https://t.me/Affiliates27bot)
+
+---
+
+## Ecosystem Links
+
+- [NEWS](https://github.com/ram133/NEWS) — Free daily AI newsletter (Watch for free delivery)
+- [flex-ai](https://github.com/ram133/flex-ai) — Personal AI leverage system
+- [Digital Factory](https://github.com/ram133/digital_factory) — Full free-to-paid catalog
+- [start-here](https://github.com/ram133/start-here) — Zero-cost entry point
+- [Growth Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)
 
 ---
 
@@ -129,8 +151,4 @@ This is **not** an official xAI project — it is a personal showcase of high-le
 
 **Star the repo** if you want to watch (and help) a real product get built in public.
 
-## Tools & $9 Digital Pack
-Free open web utilities and optional $9 digital pack for `GROK`.
----
-**Clifford Ray Hackett** | PayPal (`https://www.paypal.com/paypalme/YOUR_HANDLE/9`) & Signal MobileCoin (`Iknowme.08`) | `671-IKNOWME` (`671-456-6963`)
-Storefront: https://ram133.github.io/digital_factory/ | Directory: https://ram133.github.io/getpay/
+Built with free infrastructure only · Guam (ChST)
