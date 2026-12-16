@@ -20,7 +20,7 @@ Ship real automations, research, and content systems in minutes.
 
 **Prime directive: FREE.** Core value requires zero credit cards and zero paid subscriptions. Optional free-tier LLMs can be plugged in later and always fall back to the local engine.
 
-**Star this repo** if you want more free, high-leverage AI agent tooling.  
+**⭐ Star this repo** if you want more free, high-leverage AI agent tooling.  
 **Watch** it for updates.  
 Join the free monetization engine: [Affiliates27bot](https://t.me/Affiliates27bot)
 
@@ -135,7 +135,7 @@ Free, useful, well-documented core. No credit card required for core value.
 | Method | Details |
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | 3659745@gmail.com · crh2123@icloud.com |
+| **Email** | crh2509@icloud.com · crh2123@icloud.com |
 | **Website** | [ray.services](https://ray.services) |
 | **PayPal** | crh2123@icloud.com |
 | **Custom agents / consulting** | $1/min live sessions |
@@ -149,6 +149,6 @@ All payments go directly to Ray.
 Actively developed with **Grok** (xAI) as primary collaborator.  
 This is **not** an official xAI project — it is a personal showcase of high-leverage collaboration with AI under a strict FREE prime directive.
 
-**Star the repo** if you want to watch (and help) a real product get built in public.
+**⭐ Star the repo** if you want to watch (and help) a real product get built in public.
 
 Built with free infrastructure only · Guam (ChST)
