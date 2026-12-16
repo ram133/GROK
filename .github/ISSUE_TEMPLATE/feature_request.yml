@@ -1,0 +1,32 @@
+name: Feature Request
+description: Suggest a new free capability for the GROK AI Agent Toolkit
+title: "[Feature] "
+labels: ["enhancement", "feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a new free feature or improvement for the GROK Personal AI Agent Toolkit.
+        All suggestions must stay within free infrastructure.
+  - type: input
+    id: title
+    attributes:
+      label: Feature summary
+      placeholder: Short name of the feature
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: What should it do? Who benefits?
+    validations:
+      required: true
+  - type: textarea
+    id: free_path
+    attributes:
+      label: Free implementation path
+      description: How can this be built with free tools only?
+      placeholder: e.g. Pure Python + GitHub Actions + local models
+    validations:
+      required: true
